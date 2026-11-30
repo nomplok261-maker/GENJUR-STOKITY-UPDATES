@@ -1,8 +1,8 @@
 {
   "appName": "GENJUR AI Stockity (Baru)",
   "packageName": "com.genjur.stokityrobot.next",
-  "versionCode": 22,
-  "versionName": "1.1.11",
-  "apkUrl": "https://github.com/nomplok261-maker/GENJUR-STOKITY-UPDATES/releases/download/new-v1.1.11/genjur-stockity-new.apk",
+  "versionCode": 23,
+  "versionName": "1.1.12",
+  "apkUrl": "https://github.com/nomplok261-maker/GENJUR-STOKITY-UPDATES/releases/download/new-v1.1.12/genjur-stockity-new.apk",
   "releaseNotes": "Panel penuh menggunakan seluruh area di bawah header market Stockity. Skala kartu disesuaikan agar seluruh dashboard tetap terlihat, dan area OCR market diperlebar kembali seperti versi sebelumnya."
 }
