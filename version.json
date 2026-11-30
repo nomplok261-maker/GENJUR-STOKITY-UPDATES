@@ -1,8 +1,8 @@
 {
   "appName": "GENJUR AI Stockity (Baru)",
   "packageName": "com.genjur.stokityrobot.next",
-  "versionCode": 31,
-  "versionName": "1.0.8",
-  "apkUrl": "https://github.com/nomplok261-maker/GENJUR-STOKITY-UPDATES/releases/download/new-v1.0.8-rebuild/genjur-stockity-new.apk",
-  "releaseNotes": "v1.0.8 (31): perbaikan stabilisasi pembacaan nama market dan konsistensi analisis tren."
+  "versionCode": 32,
+  "versionName": "1.0.9",
+  "apkUrl": "https://github.com/nomplok261-maker/GENJUR-STOKITY-UPDATES/releases/download/new-v1.0.9-rebuild/genjur-stockity-new.apk",
+  "releaseNotes": "v1.0.9 (32): cooldown 3 menit dihapus; sinyal valid diperbarui setiap menit sesuai interval mode."
 }\n
