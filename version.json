@@ -1,8 +1,8 @@
 {
   "appName": "GENJUR AI Stockity (Baru)",
   "packageName": "com.genjur.stokityrobot.next",
-  "versionCode": 34,
-  "versionName": "1.0.11",
-  "apkUrl": "https://github.com/nomplok261-maker/GENJUR-STOKITY-UPDATES/releases/download/new-v1.0.11-rebuild/genjur-stockity-new.apk",
-  "releaseNotes": "v1.0.11 (34): perbaikan sinkronisasi nama market dan payout pada panel minimal."
+  "versionCode": 35,
+  "versionName": "1.0.12",
+  "apkUrl": "https://github.com/nomplok261-maker/GENJUR-STOKITY-UPDATES/releases/download/new-v1.0.12-rebuild/genjur-stockity-new.apk",
+  "releaseNotes": "v1.0.12 (35): normalisasi tampilan nama market OTC tanpa tanda kurung."
 }\n
