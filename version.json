@@ -1,8 +1,8 @@
 {
   "appName": "GENJUR AI Stockity (Baru)",
   "packageName": "com.genjur.stokityrobot.next",
-  "versionCode": 44,
-  "versionName": "1.0.21",
-  "apkUrl": "https://github.com/nomplok261-maker/GENJUR-STOKITY-UPDATES/releases/download/new-v1.0.21-rebuild/genjur-stockity-new.apk",
-  "releaseNotes": "v1.0.21 (44): perbaikan pembacaan market OCR, faktor penilaian visual dipertahankan, dan pemeriksaan pembaruan otomatis."
+  "versionCode": 45,
+  "versionName": "1.0.22",
+  "apkUrl": "https://github.com/nomplok261-maker/GENJUR-STOKITY-UPDATES/releases/download/new-v1.0.22-rebuild/genjur-stockity-new.apk",
+  "releaseNotes": "v1.0.22 (45): kartu waktu transaksi dihapus dari panel; jadwal sinyal M5 dan expiry 1 menit tetap berjalan."
 }\n
