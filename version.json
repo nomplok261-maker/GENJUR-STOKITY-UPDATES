@@ -1,8 +1,8 @@
 {
   "appName": "GENJUR AI Stockity (Baru)",
   "packageName": "com.genjur.stokityrobot.next",
-  "versionCode": 49,
-  "versionName": "1.0.26",
-  "apkUrl": "https://github.com/nomplok261-maker/GENJUR-STOKITY-UPDATES/releases/download/new-v1.0.26-rebuild/genjur-stockity-new.apk",
-  "releaseNotes": "v1.0.26 (49): kartu Pengaturan Sinyal dihapus; Detail Faktor menampilkan skor BUY/SELL dan bobot untuk 8 faktor; bobot total 100%. Perbaikan kompilasi tes v1.0.26. Kartu Analisis Sinyal tetap menampilkan siklus M5 dan countdown expiry 1 menit."
+  "versionCode": 50,
+  "versionName": "1.0.27",
+  "apkUrl": "https://github.com/nomplok261-maker/GENJUR-STOKITY-UPDATES/releases/download/new-v1.0.27-rebuild/genjur-stockity-new.apk",
+  "releaseNotes": "v1.0.27 (50): kartu Pengaturan Sinyal dihapus; Warna sinyal BUY hijau terang, SELL merah, dan WAIT amber; Detail Faktor menampilkan skor BUY/SELL dan bobot untuk 8 faktor. Kartu Analisis Sinyal tetap menampilkan siklus M5 dan countdown expiry 1 menit."
 }\n
