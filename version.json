@@ -1,8 +1,8 @@
 {
   "appName": "GENJUR AI Stockity (Baru)",
   "packageName": "com.genjur.stokityrobot.next",
-  "versionCode": 63,
-  "versionName": "1.0.40",
-  "apkUrl": "https://github.com/nomplok261-maker/GENJUR-STOKITY-UPDATES/releases/download/new-v1.0.40-rebuild/genjur-stockity-new.apk",
-  "releaseNotes": "v1.0.40 (63): menampilkan dampak kontribusi poin BUY/SELL dari masing-masing delapan faktor; rincian faktor diperbarui setiap frame; bobot total 100%; estimasi berbasis visual candle."
+  "versionCode": 64,
+  "versionName": "1.0.41",
+  "apkUrl": "https://github.com/nomplok261-maker/GENJUR-STOKITY-UPDATES/releases/download/new-v1.0.41-rebuild/genjur-stockity-new.apk",
+  "releaseNotes": "v1.0.41 (64): menampilkan dampak kontribusi poin BUY/SELL dari masing-masing delapan faktor; rincian faktor diperbarui setiap frame; bobot total 100%; estimasi berbasis visual candle."
 }\n
